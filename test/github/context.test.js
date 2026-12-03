@@ -1,5 +1,6 @@
 const { join } = require("path");
 
+const mergeGroupEvent = require("./events/merge-group.json");
 const prOpenEvent = require("./events/pull-request-open.json");
 const prSyncEvent = require("./events/pull-request-sync.json");
 const pushEvent = require("./events/push.json");
@@ -21,6 +22,7 @@ const {
 } = require("../../src/github/context");
 
 const invalidEventPath = "/path/to/invalid/event.json";
+const mergeGroupEventPath = join(__dirname, "events", "merge-group.json");
 const prOpenEventPath = join(__dirname, "events", "pull-request-open.json");
 const prSyncEventPath = join(__dirname, "events", "pull-request-sync.json");
 const pushEventPath = join(__dirname, "events", "push.json");
@@ -81,6 +83,10 @@ describe("parseEnvFile()", () => {
 		expect(parseEnvFile(prSyncEventPath)).toEqual(prSyncEvent);
 	});
 
+	test('parses "merge_group" event successfully', () => {
+		expect(parseEnvFile(mergeGroupEventPath)).toEqual(mergeGroupEvent);
+	});
+
 	test("throws error for invalid `event.json` path", () => {
 		expect(() => parseEnvFile(invalidEventPath)).toThrow();
 	});
@@ -96,6 +102,12 @@ describe("parseBranch()", () => {
 		expect(parseBranch("pull_request", prSyncEvent)).toEqual(BRANCH);
 	});
 
+	test('works with "merge_group" event', () => {
+		expect(parseBranch("merge_group", mergeGroupEvent)).toEqual(
+			"gh-readonly-queue/master/pr-1-0d5b2a9a7c5c8d5e3cb4e1a2d0b26b9f4f1f2c3e",
+		);
+	});
+
 	test("throws error for unsupported event", () => {
 		expect(() => parseBranch("other_event", pushEvent)).toThrow();
 	});
@@ -105,6 +117,16 @@ describe("parseRepository()", () => {
 	test('works with "push" event', () => {
 		// Fork detection is not supported for "push" events
 		expect(parseRepository("push", pushEvent)).toEqual({
+			repoName: REPOSITORY,
+			cloneUrl: `https://github.com/${REPOSITORY}.git`,
+			forkName: undefined,
+			forkCloneUrl: undefined,
+			hasFork: false,
+		});
+	});
+
+	test('works with "merge_group" event', () => {
+		expect(parseRepository("merge_group", mergeGroupEvent)).toEqual({
 			repoName: REPOSITORY,
 			cloneUrl: `https://github.com/${REPOSITORY}.git`,
 			forkName: undefined,
