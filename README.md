@@ -474,6 +474,10 @@ If `auto_fix` is enabled and the default `GITHUB_TOKEN` is used, none of the lin
 
 For details and comments, please refer to [#65](https://github.com/wearerequired/lint-action/issues/65) and [#74](https://github.com/wearerequired/lint-action/issues/74).
 
+### Merge queues
+
+The action can run on `merge_group` events, so its checks can be required by a [merge queue](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue). Merge queue branches are read-only, so `auto_fix` is ignored on these events and the action only reports the linting results.
+
 <br>
 
 [![a required open source product - let's get in touch](https://media.required.com/images/open-source-banner.png)](https://required.com/en/lets-get-in-touch/)

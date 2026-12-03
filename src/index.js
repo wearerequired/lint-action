@@ -14,7 +14,7 @@ const { getSummary, normalizeLintResultPaths } = require("./utils/lint-result");
  */
 async function runAction() {
 	const context = getContext();
-	const autoFix = core.getInput("auto_fix") === "true";
+	let autoFix = core.getInput("auto_fix") === "true";
 	const commit = core.getInput("commit") === "true";
 	const skipVerification = core.getInput("git_no_verify") === "true";
 	const continueOnError = core.getInput("continue_on_error") === "true";
@@ -36,6 +36,15 @@ async function runAction() {
 		core.error(
 			"This action does not have permission to push to forks. You may want to run it only on `push` events.",
 		);
+	}
+
+	// Merge queue branches are read-only, and the check has to describe the exact commit that will be
+	// merged, so changes must not be fixed (or pushed) there
+	if (context.eventName === "merge_group" && autoFix) {
+		core.warning(
+			"Auto-fixing is not supported on `merge_group` events because merge queue branches are read-only. Linting without auto-fix.",
+		);
+		autoFix = false;
 	}
 
 	if (autoFix) {
