@@ -3778,10 +3778,10 @@ parent-module@^1.0.0:
   dependencies:
     callsites "^3.0.0"
 
-parse-diff@^0.12.0:
-  version "0.12.0"
-  resolved "https://registry.yarnpkg.com/parse-diff/-/parse-diff-0.12.0.tgz#2ea129ba56d1e1594df784c1168e38ea711974a8"
-  integrity sha512-2Xr5mW4Bqd4CqYq2zttfw/RZraK+KcRuJvNkJzbDk3ea67Ap525XeTvBdtDE5tigJMVzIx/DMUzsShAf6+5SCA==
+parse-diff@^0.14.0:
+  version "0.14.0"
+  resolved "https://registry.yarnpkg.com/parse-diff/-/parse-diff-0.14.0.tgz#4edd338b63b40df0a799115df66e2c8994c27b0b"
+  integrity sha512-ewM8zZPBcr31hfWC7zFWg/vb4kZok3WxfaeklQAWwDoRwfhfNCLOJIL4AaMxVbofK5UXLn7z86j19MsbPSNyzw==
 
 parse-imports-exports@^0.2.4:
   version "0.2.4"
@@ -4109,10 +4109,10 @@ shebang-regex@^3.0.0:
   resolved "https://registry.yarnpkg.com/shebang-regex/-/shebang-regex-3.0.0.tgz#ae16f1644d873ecad843b0307b143362d4c42172"
   integrity sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==
 
-shescape@^3.0.2:
-  version "3.0.2"
-  resolved "https://registry.yarnpkg.com/shescape/-/shescape-3.0.2.tgz#0ff169900b365c519c79dcbf956189813c946150"
-  integrity sha512-wQqDup0r7l81TY5tVhhQgybBN+Iyabtozm+EMan54OCurlmo3lYEtAiOSB2L3adpfGcHVHNik7btT4HBLmRN9A==
+shescape@^3.0.3:
+  version "3.0.3"
+  resolved "https://registry.yarnpkg.com/shescape/-/shescape-3.0.3.tgz#3da1e80c4f65389b1aba7315a02c0c95b5fd9fe5"
+  integrity sha512-iC9qUYWPrG4vWBNqxtJJ5DbtWwZLytm+ZPtBDqL2wqnFrBllEIg5TnEdQmZrZyCvUzzu3agmLlOrEXp26HZiSw==
   dependencies:
     which "^7.0.0"
 
