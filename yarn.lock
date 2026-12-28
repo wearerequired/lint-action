@@ -1588,10 +1588,10 @@ color-name@~1.1.4:
   resolved "https://registry.yarnpkg.com/color-name/-/color-name-1.1.4.tgz#c2a09a87acbde69543de6f63fa3995c826c536a2"
   integrity sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==
 
-command-exists@^1.2.9:
-  version "1.2.9"
-  resolved "https://registry.yarnpkg.com/command-exists/-/command-exists-1.2.9.tgz#c50725af3808c8ab0260fd60b01fbfa25b954f69"
-  integrity sha512-LTQ/SGc+s0Xc0Fu5WaKnR0YiygZkm9eKFvyS+fRsU7/ZWFF8ykFM6Pc9aCVf1+xasOOZpO3BAVgVrKvsqKHV7w==
+command-exists@^1.2.10:
+  version "1.2.10"
+  resolved "https://registry.yarnpkg.com/command-exists/-/command-exists-1.2.10.tgz#e982f5ca72aa64918c02fd4ce1e5717be01d34dc"
+  integrity sha512-qPRJhebRvgRYPX/XKYl+s0Em7+uu6uoXC9t/FALyVpfKuuIOi+bQp2Pb4mm0rZEWSUAMTqwjun5pFHVObG7qKA==
 
 comment-parser@1.4.9:
   version "1.4.9"
@@ -3778,10 +3778,10 @@ parent-module@^1.0.0:
   dependencies:
     callsites "^3.0.0"
 
-parse-diff@^0.12.0:
-  version "0.12.0"
-  resolved "https://registry.yarnpkg.com/parse-diff/-/parse-diff-0.12.0.tgz#2ea129ba56d1e1594df784c1168e38ea711974a8"
-  integrity sha512-2Xr5mW4Bqd4CqYq2zttfw/RZraK+KcRuJvNkJzbDk3ea67Ap525XeTvBdtDE5tigJMVzIx/DMUzsShAf6+5SCA==
+parse-diff@^0.14.0:
+  version "0.14.0"
+  resolved "https://registry.yarnpkg.com/parse-diff/-/parse-diff-0.14.0.tgz#4edd338b63b40df0a799115df66e2c8994c27b0b"
+  integrity sha512-ewM8zZPBcr31hfWC7zFWg/vb4kZok3WxfaeklQAWwDoRwfhfNCLOJIL4AaMxVbofK5UXLn7z86j19MsbPSNyzw==
 
 parse-imports-exports@^0.2.4:
   version "0.2.4"
@@ -4109,10 +4109,10 @@ shebang-regex@^3.0.0:
   resolved "https://registry.yarnpkg.com/shebang-regex/-/shebang-regex-3.0.0.tgz#ae16f1644d873ecad843b0307b143362d4c42172"
   integrity sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==
 
-shescape@^3.0.2:
-  version "3.0.2"
-  resolved "https://registry.yarnpkg.com/shescape/-/shescape-3.0.2.tgz#0ff169900b365c519c79dcbf956189813c946150"
-  integrity sha512-wQqDup0r7l81TY5tVhhQgybBN+Iyabtozm+EMan54OCurlmo3lYEtAiOSB2L3adpfGcHVHNik7btT4HBLmRN9A==
+shescape@^3.1.0:
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/shescape/-/shescape-3.1.0.tgz#d78305f849fa27be26a192eedf8e1b9bf7bd44fb"
+  integrity sha512-bQPea5Dv2XQ1KXqfvCrOqEEUvLmOd6ZMU/rMV42jZWdFMa1NRG1MjRfrj0z240I0162cLPYC2t8V6eGGvf7opw==
   dependencies:
     which "^7.0.0"
 
