@@ -16,10 +16,10 @@
 	},
 	"dependencies": {
 		"@actions/core": "^2.0.3",
-		"command-exists": "^1.2.9",
+		"command-exists": "^1.2.10",
 		"glob": "^14.0.6",
-		"parse-diff": "^0.12.0",
-		"shescape": "^3.0.2"
+		"parse-diff": "^0.14.0",
+		"shescape": "^3.1.0"
 	},
 	"peerDependencies": {},
 	"devDependencies": {
